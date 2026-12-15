@@ -1,4 +1,4 @@
-# Repositório de Atividades — Algoritmos e Técnicas de Programação I
+# Repositório de Atividades — Desenvolvimento Web
 
 ## Observações
 
